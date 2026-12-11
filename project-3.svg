@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <ellipse cx="400" cy="300" rx="200" ry="180" fill="white" fill-opacity="0.03" stroke="white" stroke-opacity="0.1" stroke-width="2"/>
+  <path d="M200 300 Q400 100 600 300" stroke="url(#accent1)" stroke-width="3" fill="none" stroke-dasharray="10,10"/>
+  <circle cx="400" cy="300" r="60" fill="url(#accent2)"/>
+  <text x="400" y="310" text-anchor="middle" font-family="system-ui, sans-serif" font-size="24" font-weight="600" fill="white" fill-opacity="0.8">💍</text>
+  <ellipse cx="400" cy="450" rx="150" ry="30" fill="white" fill-opacity="0.05"/>
+  <text x="400" y="520" text-anchor="middle" font-family="system-ui, sans-serif" font-size="20" font-weight="600" fill="white" fill-opacity="0.3">Wedding Invitation</text>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="800" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050816"/>
+      <stop offset="50%" stop-color="#0B1020"/>
+      <stop offset="100%" stop-color="#050816"/>
+    </linearGradient>
+    <linearGradient id="accent1" x1="200" y1="300" x2="600" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8B5CF6"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+    <linearGradient id="accent2" x1="340" y1="240" x2="460" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+  </defs>
+</svg>

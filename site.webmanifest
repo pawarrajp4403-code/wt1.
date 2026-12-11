@@ -1,0 +1,36 @@
+{
+  "name": "Web Tech Solutions",
+  "short_name": "WebTech",
+  "description": "Creative digital agency providing website development, digital wedding invitations, and custom digital solutions in Kagal, Kolhapur, Maharashtra.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#050816",
+  "theme_color": "#050816",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["business", "technology", "design"],
+  "screenshots": [],
+  "shortcuts": [
+    {
+      "name": "Contact Us",
+      "short_name": "Contact",
+      "description": "Get in touch with Web Tech Solutions",
+      "url": "/#contact",
+      "icons": [{ "src": "/favicon.svg", "sizes": "96x96" }]
+    },
+    {
+      "name": "Our Services",
+      "short_name": "Services",
+      "description": "View our digital services",
+      "url": "/#services",
+      "icons": [{ "src": "/favicon.svg", "sizes": "96x96" }]
+    }
+  ]
+}

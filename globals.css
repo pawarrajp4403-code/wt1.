@@ -1,0 +1,176 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: #050816;
+    --foreground: #FFFFFF;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    @apply bg-primary text-text-white font-inter;
+    background: var(--background);
+    color: var(--foreground);
+  }
+
+  ::selection {
+    @apply bg-accent-neon/30 text-text-white;
+  }
+
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    @apply bg-primary;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply bg-accent-blue/50 rounded-full;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-accent-neon;
+  }
+
+  :focus-visible {
+    @apply outline-none ring-2 ring-accent-neon ring-offset-2 ring-offset-primary;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+@layer components {
+  .container-custom {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+
+  .section-padding {
+    @apply py-20 sm:py-28 lg:py-32;
+  }
+
+  .section-heading {
+    @apply font-space-grotesk text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight;
+  }
+
+  .section-subtitle {
+    @apply text-text-muted text-lg sm:text-xl max-w-3xl mx-auto mt-4 text-center;
+  }
+
+  .btn-primary {
+    @apply relative px-8 py-4 font-sora font-medium text-base overflow-hidden
+           bg-gradient-to-r from-accent-blue to-accent-violet
+           text-text-white rounded-lg
+           transition-all duration-300
+           hover:shadow-glow-mixed hover:scale-[1.02]
+           active:scale-[0.98]
+           focus:outline-none focus:ring-2 focus:ring-accent-neon focus:ring-offset-2 focus:ring-offset-primary;
+  }
+
+  .btn-secondary {
+    @apply relative px-8 py-4 font-sora font-medium text-base
+           border border-accent-neon/30 bg-primary/50 backdrop-blur-sm
+           text-text-white rounded-lg
+           transition-all duration-300
+           hover:bg-accent-neon/10 hover:border-accent-neon/50 hover:shadow-glow-blue
+           active:scale-[0.98]
+           focus:outline-none focus:ring-2 focus:ring-accent-neon focus:ring-offset-2 focus:ring-offset-primary;
+  }
+
+  .btn-whatsapp {
+    @apply relative px-8 py-4 font-sora font-medium text-base
+           bg-green-600 hover:bg-green-500
+           text-text-white rounded-lg
+           transition-all duration-300
+           hover:shadow-[0_0_30px_rgba(34,197,94,0.4)] hover:scale-[1.02]
+           active:scale-[0.98]
+           flex items-center gap-2
+           focus:outline-none focus:ring-2 focus:ring-green-500 focus:ring-offset-2 focus:ring-offset-primary;
+  }
+
+  .glass-card {
+    @apply bg-primary/50 backdrop-blur-md border border-white/10 rounded-2xl
+           transition-all duration-500
+           hover:border-accent-neon/30 hover:shadow-glow-mixed;
+  }
+
+  .glass-card-hover {
+    @apply hover:scale-[1.02] hover:shadow-glow-mixed hover:border-accent-neon/50;
+  }
+
+  .gradient-border {
+    @apply relative before:absolute before:inset-0 before:rounded-[inherit] before:p-[1px]
+           before:bg-gradient-to-r before:from-accent-neon before:to-accent-violet before:-z-10
+           before:opacity-0 before:transition-opacity duration-300
+           hover:before:opacity-100;
+  }
+
+  .text-gradient {
+    @apply bg-gradient-to-r from-accent-neon via-accent-blue to-accent-violet bg-clip-text text-transparent;
+  }
+
+  .hero-gradient-bg {
+    background: radial-gradient(ellipse at center, rgba(37, 99, 235, 0.15) 0%, transparent 70%),
+                radial-gradient(ellipse at 80% 20%, rgba(139, 92, 246, 0.15) 0%, transparent 60%),
+                radial-gradient(ellipse at 20% 80%, rgba(56, 189, 248, 0.1) 0%, transparent 50%),
+                #050816;
+  }
+
+  .grid-pattern {
+    background-image:
+      linear-gradient(rgba(56, 189, 248, 0.03) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(56, 189, 248, 0.03) 1px, transparent 1px);
+    background-size: 60px 60px;
+  }
+
+  .magnetic-btn {
+    @apply relative overflow-hidden;
+  }
+
+  .input-field {
+    @apply w-full px-6 py-4 bg-primary/50 backdrop-blur-sm border border-white/10
+           rounded-lg text-text-white placeholder:text-text-muted/50
+           focus:outline-none focus:border-accent-neon/50 focus:ring-2 focus:ring-accent-neon/20
+           transition-all duration-300;
+  }
+
+  .label-field {
+    @apply block text-sm font-sora font-medium text-text-muted mb-2;
+  }
+}
+
+@layer utilities {
+  .animate-delay-100 { animation-delay: 100ms; }
+  .animate-delay-200 { animation-delay: 200ms; }
+  .animate-delay-300 { animation-delay: 300ms; }
+  .animate-delay-400 { animation-delay: 400ms; }
+  .animate-delay-500 { animation-delay: 500ms; }
+  .animate-delay-600 { animation-delay: 600ms; }
+  .animate-delay-700 { animation-delay: 700ms; }
+  .animate-delay-800 { animation-delay: 800ms; }
+  .animate-delay-900 { animation-delay: 900ms; }
+  .animate-delay-1000 { animation-delay: 1000ms; }
+
+  .perspective-1000 { perspective: 1000px; }
+  .transform-style-3d { transform-style: preserve-3d; }
+  .backface-hidden { backface-visibility: hidden; }
+
+  .text-balance { text-wrap: balance; }
+}

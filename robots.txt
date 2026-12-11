@@ -1,0 +1,15 @@
+# Web Tech Solutions - Robots.txt
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://webtechsolutions.in/sitemap.xml
+
+# Disallow private/admin areas
+Disallow: /node_modules/
+Disallow: /src/
+Disallow: /*.json$
+Disallow: /*.config.*
+
+# Crawl-delay for respectful crawling
+Crawl-delay: 10

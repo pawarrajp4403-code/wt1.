@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" fill="url(#grad)"/>
+  <circle cx="200" cy="160" r="80" fill="white" fill-opacity="0.1"/>
+  <circle cx="200" cy="280" r="100" fill="white" fill-opacity="0.05"/>
+  <text x="200" y="350" text-anchor="middle" font-family="system-ui, sans-serif" font-size="24" font-weight="600" fill="white" fill-opacity="0.3">GL</text>
+  <defs>
+    <linearGradient id="grad" x1="0" y1="0" x2="400" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+  </defs>
+</svg>

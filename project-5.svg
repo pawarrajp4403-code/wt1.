@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect x="100" y="120" width="600" height="380" rx="12" fill="white" fill-opacity="0.05" stroke="white" stroke-opacity="0.1" stroke-width="2"/>
+  <rect x="140" y="160" width="250" height="24" rx="4" fill="white" fill-opacity="0.2"/>
+  <rect x="140" y="200" width="150" height="16" rx="4" fill="white" fill-opacity="0.1"/>
+  <rect x="500" y="160" width="160" height="40" rx="8" fill="url(#accent1)"/>
+  <rect x="140" y="280" width="200" height="200" rx="8" fill="white" fill-opacity="0.03" stroke="white" stroke-opacity="0.05" stroke-width="1"/>
+  <rect x="360" y="280" width="200" height="200" rx="8" fill="white" fill-opacity="0.03" stroke="white" stroke-opacity="0.05" stroke-width="1"/>
+  <rect x="580" y="280" width="200" height="200" rx="8" fill="white" fill-opacity="0.03" stroke="white" stroke-opacity="0.05" stroke-width="1"/>
+  <rect x="140" y="500" width="600" height="60" rx="8" fill="url(#accent2)"/>
+  <text x="400" y="580" text-anchor="middle" font-family="system-ui, sans-serif" font-size="20" font-weight="600" fill="white" fill-opacity="0.3">E-commerce</text>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="800" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050816"/>
+      <stop offset="50%" stop-color="#0B1020"/>
+      <stop offset="100%" stop-color="#050816"/>
+    </linearGradient>
+    <linearGradient id="accent1" x1="500" y1="160" x2="660" y2="200" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <linearGradient id="accent2" x1="140" y1="500" x2="740" y2="560" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+  </defs>
+</svg>
